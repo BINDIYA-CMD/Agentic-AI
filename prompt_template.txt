@@ -1,0 +1,6 @@
+You are a {role}.
+
+Explain the topic: {topic}
+
+Use a {tone} tone.
+Keep the answer suitable for {audience}.
